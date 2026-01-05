@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import "tailwindcss";
+
+
+@layer base {
+    body{
+         font-family: "DM Sans", sans-serif;
+         font-style: normal;
+    }
+}
+
+@layer components{
+        .navbar_rnd_icn{
+            @apply p-2 
+        }
+        .navbar_rnd_icn:hover {
+            @apply bg-blue-100 rounded-full p-2 cursor-pointer
+        }
+
+        .navbar_links{
+            @apply px-3 py-2  text-sm font-normal text-[#11142D]
+        }
+        .navbar_links:hover{
+            @apply bg-blue-100 rounded-md px-3 py-2 cursor-pointer;
+        }
+
+        .sidebar{
+            width: 6rem;
+            @apply  overflow-x-hidden transition-[width] border-r-1 bg-white border-gray-200 duration-300 ease-in-out;
+            
+        }
+        
+        .sidebar.slide{
+            width: 18rem;
+            @apply absolute border-r-1 border-gray-200 overflow-x-hidden
+                }
+
+        .btn_primary {
+            @apply bg-indigo-800 rounded-md px-3 py-1 text-white hover:cursor-pointer
+                }
+
+        .small_text {
+            @apply text-stone-400 text-xs
+        }
+        
+        
+}
