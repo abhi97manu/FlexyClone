@@ -5,9 +5,9 @@ import MonthSales from "./MonthSales";
 
 const Dashboard = () => {
   return (
-    <div className="w-full lg:w-[60rem] h-full flex place-self-center relative">
+    <div className="w-full md:w-[60rem] xl:w-[90rem] h-full flex place-self-center ">
       {/* Section One - Horizontal */}
-      <div className="w-full h-[30%]  grid grid-cols-2">
+      <div className="w-full md:h-[35%] h-[40%] xl:h-[40%] grid grid-cols-2">
         <div className="lg:col-span-1 col-span-2 grid grid-rows-2">
           <div className="row-span-1 p-2">
             {/* Latest Report Section */}

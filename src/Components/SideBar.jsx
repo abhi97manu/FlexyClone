@@ -4,7 +4,7 @@ const SideBar = () => {
   const [togl_side, setTogl_side] = useState(false);
 
   return (
-    <div className=" relative w-26 h-full sidebar lg:flex hidden ">
+    <div className=" h-full sidebar lg:flex hidden  ">
       <div  className={` box-border px-9 h-full absolute sidebar ${togl_side ? "slide" : ""}`} onMouseEnter={() => {
           setTogl_side(true);
         }}
