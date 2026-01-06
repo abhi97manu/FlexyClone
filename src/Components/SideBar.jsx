@@ -5,7 +5,7 @@ const SideBar = () => {
 
   return (
     <div className=" h-full sidebar lg:flex hidden  ">
-      <div  className={` box-border px-9 h-full absolute sidebar ${togl_side ? "slide" : ""}`} onMouseEnter={() => {
+      <div  className={` box-border px-7 h-full absolute sidebar ${togl_side ? "slide" : ""}`} onMouseEnter={() => {
           setTogl_side(true);
         }}
         onMouseLeave={() => {
@@ -17,7 +17,7 @@ const SideBar = () => {
           {/* <h1 className="text-2xl font-bold ">Flexy</h1> */}
         </div>
         <div className="my-4">
-          {togl_side ? <h1>Home</h1> : <h1 className="ml-2">...</h1>}
+          {togl_side ? <h1>Home</h1> : <h1 className="place-self-center">...</h1>}
         </div>
         <div className="absolute ">
           <SideComp togl_side={togl_side} name={"Analytics"} Icon={pieIcon} />
@@ -33,7 +33,7 @@ export default SideBar;
 function SideComp({ togl_side, name, Icon }) {
   return (
   
-      <div className={`${togl_side ? "flex" : ""} gap-2 my-4 p-2 items-center border rounded-md`}>
+      <div className={`${togl_side ? "flex" : ""} gap-2 my-4 p-2 items-center  rounded-md`}>
         {Icon}
         {togl_side && <h1> {name}</h1>}
        
